@@ -20,15 +20,11 @@ body {
   background: #0a111d;
   position: sticky;
   top: 0;
+  z-index: 9;
 }
 .site-header h1 { margin: 16px 0 4px; font-size: 28px; }
 .site-header p { margin: 0 0 12px; color: var(--muted); }
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  padding-bottom: 14px;
-}
+nav { display: flex; flex-wrap: wrap; gap: 10px; padding-bottom: 14px; }
 nav a {
   color: var(--muted);
   text-decoration: none;
@@ -56,8 +52,7 @@ main { padding: 24px 0 40px; }
 .post-title a { color: var(--text); text-decoration: none; }
 .post-title a:hover { color: var(--primary); }
 .post-summary { margin: 0; color: #bfd0ef; }
-.site-footer {
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  padding: 16px 0 28px;
-}
+.article-body { line-height: 1.9; color: #cdd9f5; }
+.article-body p { margin: 0 0 1em; }
+.back-link { display: inline-block; margin-bottom: 14px; color: var(--primary); text-decoration: none; }
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); padding: 16px 0 28px; }

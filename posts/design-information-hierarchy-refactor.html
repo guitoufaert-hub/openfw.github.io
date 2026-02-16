@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>后台管理页面信息层级重构 · OpenFW</title>
+  <meta name="description" content="把复杂筛选区拆成两层交互，减少新用户首次误操作。" />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:title" content="后台管理页面信息层级重构" />
+  <meta property="og:description" content="把复杂筛选区拆成两层交互，减少新用户首次误操作。" />
+  <meta property="og:type" content="article" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>OpenFW</h1>
+      <p>设计案例</p>
+      <nav>
+        <a href="../index.html">首页</a>
+        <a href="../sections/thoughts.html">碎碎念</a>
+        <a href="../sections/network.html">网络技术</a>
+        <a href="../sections/finance.html">经济玩卡</a>
+        <a href="../sections/deals.html">羊毛合集</a>
+        <a href="../sections/design.html">设计案例</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="panel">
+      <a class="back-link" href="../index.html">← 返回首页</a>
+      <div class="post-meta">设计案例 · 2026-02-16</div>
+      <h2 class="post-title">后台管理页面信息层级重构</h2>
+      <p class="post-summary">把复杂筛选区拆成两层交互，减少新用户首次误操作。</p>
+      <article class="article-body">
+        <p>这次改版的核心目标是把‘高频动作’和‘低频配置’分离，避免用户在同一屏同时处理太多决策。</p>
+        <p>我们把筛选条件拆成‘即时筛选’与‘高级筛选’，并给高级筛选增加可视化标签，让用户随时知道自己打开了哪些条件。</p>
+        <p>上线后，首日新用户误操作率下降，任务完成速度提升。下一步会继续优化移动端的筛选入口。</p>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap">© 2026 OpenFW</div></footer>
+</body>
+</html>

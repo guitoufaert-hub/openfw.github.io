@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>家庭网络分流策略：隐私与速度的平衡 · OpenFW</title>
+  <meta name="description" content="按域名和目的地精细分流，减少不必要的全局代理开销。" />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:title" content="家庭网络分流策略：隐私与速度的平衡" />
+  <meta property="og:description" content="按域名和目的地精细分流，减少不必要的全局代理开销。" />
+  <meta property="og:type" content="article" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>OpenFW</h1>
+      <p>网络技术</p>
+      <nav>
+        <a href="../index.html">首页</a>
+        <a href="../sections/thoughts.html">碎碎念</a>
+        <a href="../sections/network.html">网络技术</a>
+        <a href="../sections/finance.html">经济玩卡</a>
+        <a href="../sections/deals.html">羊毛合集</a>
+        <a href="../sections/design.html">设计案例</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="panel">
+      <a class="back-link" href="../index.html">← 返回首页</a>
+      <div class="post-meta">网络技术 · 2026-02-15</div>
+      <h2 class="post-title">家庭网络分流策略：隐私与速度的平衡</h2>
+      <p class="post-summary">按域名和目的地精细分流，减少不必要的全局代理开销。</p>
+      <article class="article-body">
+        <p>分流不是‘开或关’，而是策略编排。把必须代理的目标和本地直连目标拆开，能明显降低时延波动。</p>
+        <p>建议先做最小策略集合：系统更新、金融服务、本地 CDN 直连；敏感服务和跨区内容走代理。</p>
+        <p>监控上重点看 DNS 命中、失败重试次数和出口节点负载，别只盯平均延迟。</p>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap">© 2026 OpenFW</div></footer>
+</body>
+</html>

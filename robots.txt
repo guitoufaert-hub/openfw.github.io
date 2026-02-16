@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guitoufaert-hub.github.io/openfw.github.io/sitemap.xml

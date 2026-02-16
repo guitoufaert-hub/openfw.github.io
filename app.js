@@ -22,10 +22,11 @@
   postList.innerHTML = sorted.map(p => {
     const d = new Date(p.date);
     const dstr = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    const link = `${root}/posts/${p.slug}.html`;
     return `
       <li class="post-item">
         <div class="post-meta">${p.section} · ${dstr}</div>
-        <h3 class="post-title"><a href="${p.url}">${p.title}</a></h3>
+        <h3 class="post-title"><a href="${link}">${p.title}</a></h3>
         <p class="post-summary">${p.summary}</p>
       </li>
     `;
